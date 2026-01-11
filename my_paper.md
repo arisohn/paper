@@ -1,0 +1,28 @@
+Gradient Surgery for Multi-Task Learning	2020	Multi-Task Learning, Optimization
+GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models	2025	Foundation Models, Reasoning, Coding, Agentic
+Metacognitive Reuse: Turning Recurring LLM Reasoning Into Concise Behaviors	2025	Reasoning, Efficiency, Chain-of-Thought
+Black-Box On-Policy Distillation of Large Language Models	2025	Knowledge Distillation, Reinforcement Learning
+Defeating the Training-Inference Mismatch via FP16	2025	Training, Reinforcement Learning, Optimization
+Prompt Repetition Improves Non-Reasoning LLMs	2025	Prompting
+Stabilizing Reinforcement Learning with LLMs: Formulation and Practices	2025	Reinforcement Learning, Training, MoE
+Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes	2023	Knowledge Distillation, Chain-of-Thought, Reasoning
+Distilling the Knowledge in a Neural Network	2015	Knowledge Distillation
+AlphaMaze: Enhancing Large Language Models' Spatial Intelligence via GRPO	2025	Reasoning, Reinforcement Learning, Spatial Intelligence
+Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?	2025	Reinforcement Learning, Reasoning, Analysis
+Base Models Know How to Reason, Thinking Models Learn When	2025	Reasoning, Interpretability
+Why Can't Transformers Learn Multiplication? Reverse-Engineering Reveals Long-Range Dependency Pitfalls	2025	Transformers, Arithmetic, Interpretability
+DATETIME: A new benchmark to measure LLM translation and reasoning capabilities	2025	Benchmark, Reasoning
+Self-Improving Transformers Overcome Easy-to-Hard and Length Generalization Challenges	2025	Self-Improvement, Generalization
+Teaching Arithmetic to Small Transformers	2024	Arithmetic, Transformers
+DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning	2025	Reinforcement Learning, Reasoning
+Front-Loading Reasoning: The Synergy between Pretraining and Post-Training Data	2025	Pretraining, Reasoning, Data
+A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity	2024	Alignment, Interpretability, DPO
+Let's Verify Step by Step	2023	Process Supervision, Reasoning
+On the Generalization of SFT: A Reinforcement Learning Perspective with Reward Rectification	2025	SFT, Reinforcement Learning, Training
+Energy-Based Transformers are Scalable Learners and Thinkers	2025	Transformers, Architecture
+Self-Consistency Improves Chain of Thought Reasoning in Language Models	2023	Chain-of-Thought, Reasoning, Prompting
+ReTool: Reinforcement Learning for Strategic Tool Use in LLMs	2025	Reinforcement Learning, Tool Use
+TreeRL: LLM Reinforcement Learning with On-Policy Tree Search	2025	Reinforcement Learning, Tree Search
+Wider or Deeper? Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search	2025	Inference-Time Compute, Tree Search
+Reflect, Retry, Reward: Self-Improving LLMS via Reinforcement Learning	2025	Reinforcement Learning, Self-Improvement
+L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning	2025	Reinforcement Learning, Reasoning, Length Control

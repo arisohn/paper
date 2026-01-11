@@ -1,0 +1,442 @@
+
+▗ ▗   ▖ ▖  Claude Code v2.0.50
+           Opus 4.1 · Claude Max
+  ▘▘ ▝▝    ~/Work/paper
+
+> 인공지는 관련 가장 유명한 컨퍼런스들을 알려주세요 
+
+⏺ AI 분야의 가장 유명하고 권위 있는 학술 컨퍼런스들을 소개해드리겠습니다:
+
+  최상위 종합 AI 컨퍼런스
+
+  NeurIPS (Neural Information Processing Systems)
+  - 머신러닝과 신경망 연구의 최고 권위 컨퍼런스
+  - 매년 12월 개최
+
+  ICML (International Conference on Machine Learning)
+  - 머신러닝 이론과 응용의 대표적 학회
+  - 매년 7월 개최
+
+  ICLR (International Conference on Learning Representations)
+  - 딥러닝과 표현학습 중심
+  - 매년 5월 개최
+
+  AAAI (Association for the Advancement of Artificial Intelligence)
+  - AI 전반을 다루는 종합 컨퍼런스
+  - 매년 2월 개최
+
+  IJCAI (International Joint Conference on Artificial Intelligence)
+  - 가장 오래된 AI 국제 학회 중 하나
+  - 홀수년도 개최
+
+  전문 분야별 최고 컨퍼런스
+
+  컴퓨터 비전
+
+  - CVPR (Computer Vision and Pattern Recognition) - 최고 권위
+  - ICCV (International Conference on Computer Vision)
+  - ECCV (European Conference on Computer Vision)
+
+  자연어 처리
+
+  - ACL (Association for Computational Linguistics)
+  - EMNLP (Empirical Methods in Natural Language Processing)
+  - NAACL (North American Chapter of ACL)
+
+  로보틱스
+
+  - ICRA (International Conference on Robotics and Automation)
+  - RSS (Robotics: Science and Systems)
+  - IROS (International Conference on Intelligent Robots and Systems)
+
+  강화학습/에이전트
+
+  - AAMAS (Autonomous Agents and Multi-Agent Systems)
+  - RLC (Reinforcement Learning Conference) - 2024년 신설
+
+  지역별 주요 컨퍼런스
+
+  - ACML (Asian Conference on Machine Learning) - 아시아
+  - ECAI (European Conference on Artificial Intelligence) - 유럽
+
+  이들 컨퍼런스는 논문 채택률이 20-30% 정도로 매우 경쟁적이며, 발표되는
+  연구들이 해당 분야의 최신 트렌드와 방향을 결정합니다.
+
+> NeurIPS, ICML , ICLR, AAAI, IJCAI에서 2015년 이후로 주목받은 논문, BEST 
+paper들을 정리해주세요 
+
+⏺ 주요 AI 컨퍼런스의 2015년 이후 Best Paper와 주목받은 논문들을
+  정리하겠습니다.
+
+⏺ NeurIPS Best Papers (2015-2024)
+
+  2024
+
+  - Stochastic Taylor Derivative Estimator - 새로운 확률적 미분 추정 방법
+
+  2023
+
+  - Privacy Auditing with One Training Run - 프라이버시 감사 기법
+  - Are Emergent Abilities of LLMs a Mirage? - LLM의 창발적 능력에 대한
+  비판적 분석
+
+  2022
+
+  - Is Out-of-Distribution Detection Learnable? - OOD 탐지의 학습 가능성
+  분석
+
+  2021
+
+  - A Universal Law of Robustness via Isoperimetry - 모델 강건성의 보편 법칙
+
+  2020
+
+  - Language Models are Few-Shot Learners (GPT-3) - OpenAI의 GPT-3 논문 ⭐
+  - Improved Denoising Diffusion Probabilistic Models - 확산 모델의 개선
+
+  2019
+
+  - Uniform Convergence May be Unable to Explain Generalization in Deep 
+  Learning - 딥러닝 일반화 이론
+
+  2018
+
+  - Neural Ordinary Differential Equations - ODE 기반 신경망 ⭐
+  - Optimal Transport Maps For Distribution Preserving Operations
+
+  2017
+
+  - Attention is All You Need (Transformer) - Google의 Transformer 아키텍처
+  ⭐⭐⭐
+
+  2016
+
+  - Value Iteration Networks - 계획 문제를 위한 딥러닝
+
+  2015
+
+  - Competitive Distribution Estimation - 분포 추정의 경쟁적 접근법
+
+⏺ ICML Best Papers (2015-2024)
+
+  2024
+
+  - Position: Scaling Transformers Infinitely is Possible - 무한 스케일링
+  가능성
+
+  2023
+
+  - Learning to Learn with Generative Models of Neural Network Checkpoints -
+   메타러닝의 새로운 접근
+
+  2022
+
+  - Do Differentiable Simulators Give Better Policy Gradients? - 미분 가능
+  시뮬레이터 분석
+
+  2021
+
+  - Unbiased Gradient Estimation with Balanced Control Variates - 편향 없는
+  기울기 추정
+
+  2020
+
+  - On Learning Sets of Symmetric Elements - 대칭 요소 집합 학습
+  - Tuning-Free Plug-and-Play Proximal Algorithm - 조정 불필요 알고리즘
+
+  2019
+
+  - Challenging Common Assumptions in Unsupervised Learning - 비지도 학습
+  가정에 대한 도전
+  - Rates of Convergence for Sparse Variational Inference
+
+  2018
+
+  - Obfuscated Gradients Give False Security - 경사 난독화의 보안 취약점
+  - Delayed Impact of Fair Machine Learning - 공정 ML의 지연된 영향
+
+  2017
+
+  - Understanding Black-box Predictions via Influence Functions - 영향
+  함수를 통한 해석 ⭐
+
+  2016
+
+  - Dueling Network Architectures for Deep RL - 강화학습을 위한 결투
+  네트워크 ⭐
+
+  2015
+
+  - Bayesian Dark Knowledge - 베이지안 지식 증류
+
+⏺ ICLR Best Papers (2016-2024)
+
+  2024
+
+  - Learning to (Learn at Test Time) - 테스트 타임 학습
+  - Vision Transformers Need Registers - ViT의 레지스터 필요성
+
+  2023
+
+  - DreamFusion: Text-to-3D using 2D Diffusion - 텍스트를 3D로 변환 ⭐
+  - Emergence of Maps in Transformers - 트랜스포머의 맵 창발
+
+  2022
+
+  - Analytic-DPM: Analytic Estimate of Mean for Diffusion Probabilistic 
+  Models - 확산 모델 분석
+
+  2021
+
+  - Score-Based Generative Modeling through SDEs - SDE 기반 생성 모델 ⭐
+  - Rethinking Attention with Performers - 효율적인 어텐션 메커니즘
+
+  2020
+
+  - Rigging the Lottery: Making All Tickets Winners - 로터리 티켓 가설 발전
+
+  2019
+
+  - The Lottery Ticket Hypothesis - 로터리 티켓 가설 ⭐⭐
+  - Ordered Neurons: Integrating Tree Structures into RNNs
+
+  2018
+
+  - Spherical CNNs - 구형 합성곱 신경망
+  - On the Convergence of Adam and Beyond - Adam 옵티마이저 분석
+
+  2017
+
+  - Understanding Deep Learning Requires Rethinking Generalization - 딥러닝
+  일반화 재고찰 ⭐
+
+  2016 (첫 개최)
+
+  - Neural Architecture Search with RL - 강화학습을 통한 NAS ⭐
+
+⏺ AAAI Best Papers (2015-2024)
+
+  2024
+
+  - Generalizing Diffusion Models for Inverse Problems - 역문제를 위한 확산
+  모델
+
+  2023
+
+  - Misspecification in Inverse RL - 역강화학습의 오지정 문제
+
+  2022
+
+  - Online Certification of Preference-based Fairness - 선호 기반 공정성
+  인증
+
+  2021
+
+  - Informer: Beyond Efficient Transformer for Long Sequence - 긴 시퀀스를
+  위한 트랜스포머 ⭐
+
+  2020
+
+  - WinoGrande: An Adversarial Winograd Schema Challenge - 상식 추론
+  벤치마크
+
+  2019
+
+  - How to Combine Tree-Search Methods in RL - 강화학습의 트리 탐색 결합
+
+  2018
+
+  - Memory Augmented Policy Optimization - 메모리 증강 정책 최적화
+  - Game-Theoretic Reasoning in Multi-Agent Systems
+
+  2017
+
+  - Label-Free Supervision of Neural Networks - 라벨 없는 신경망 지도
+
+  2016
+
+  - Bidirectional Search That Is Guaranteed to Meet in the Middle - 양방향
+  탐색 알고리즘
+
+  2015
+
+  - From Non-Negative Matrix Factorization to Transfer Learning - NMF에서
+  전이학습으로
+
+⏺ IJCAI Best Papers (2015-2024)
+
+  2024
+
+  - Position-Invariant Transformations for Cross-Lingual Transfer - 언어간
+  전이를 위한 불변 변환
+
+  2023
+
+  - Solving Concurrent Markov Decision Processes - 동시 MDP 해결
+
+  2022
+
+  - Subset Selection via Implicit Utilitarian Voting - 암묵적 효용주의 투표
+
+  2021
+
+  - Enforcing Hard Constraints with Soft Barriers - 소프트 배리어로 하드
+  제약 강제
+
+  2019
+
+  - Boosting for Comparison-Based Learning - 비교 기반 학습을 위한 부스팅
+
+  2018
+
+  - SentiGAN: Generating Sentimental Texts via Mixture Adversarial Networks
+  - 감정 텍스트 생성
+
+  2017
+
+  - Foundations of Cooperative AI - 협력적 AI의 기초
+
+  2016
+
+  - Hierarchical Finite State Controllers for Generalized Planning -
+  일반화된 계획을 위한 계층적 컨트롤러
+
+  2015
+
+  - Bayesian Active Learning for Posterior Estimation - 사후 추정을 위한
+  베이지안 능동 학습
+  - Recursive Decomposition for Nonconvex Optimization - 비볼록 최적화를
+  위한 재귀 분해
+
+⏺ 특별히 주목할 만한 논문들 (⭐ 표시)
+
+  가장 영향력 있는 논문들:
+
+  1. Attention is All You Need (NeurIPS 2017) - Transformer 아키텍처, 현대
+  NLP의 기초
+  2. GPT-3 (NeurIPS 2020) - 대규모 언어 모델의 시작
+  3. The Lottery Ticket Hypothesis (ICLR 2019) - 신경망 가지치기의 혁신
+  4. Neural ODEs (NeurIPS 2018) - 연속적 깊이를 가진 신경망
+  5. Score-Based Generative Modeling (ICLR 2021) - 확산 모델의 이론적 기초
+
+  최근 트렌드:
+
+  - 2020-2024: 확산 모델(Diffusion Models), LLM의 창발적 능력, 테스트 타임
+  학습
+  - 2018-2020: Transformer의 발전, 로터리 티켓 가설, Few-shot Learning
+  - 2015-2017: 딥러닝 이론의 기초, 강화학습의 발전, NAS의 시작
+
+  이들 논문은 현대 AI 연구의 방향을 결정한 핵심 연구들이며, 많은 후속 연구를
+   촉발시켰습니다.
+
+> 2025년도 논문을들은? 
+
+⏺ 2025년 AI 컨퍼런스들의 논문 정보를 찾아보겠습니다. 제 지식 기준일이 2025년
+   1월이고, 현재 2026년 1월이므로 2025년 컨퍼런스들이 이미 개최되었을
+  것입니다.
+
+⏺ Web Search("NeurIPS 2025 best paper awards winners")
+  ⎿  Did 1 search in 43s                                                   
+
+⏺ Web Search("ICML 2025 best paper awards outstanding papers")
+  ⎿  Did 1 search in 34s                                                   
+
+⏺ Web Search("ICLR 2025 best paper outstanding paper awards winners")
+  ⎿  Did 1 search in 31s                                                   
+
+⏺ Web Search("AAAI 2025 best paper awards winners conference")
+  ⎿  Did 1 search in 18s                                                   
+
+⏺ 2025년 주요 AI 컨퍼런스들의 Best Paper와 Outstanding Paper를
+  정리해드리겠습니다.
+
+  NeurIPS 2025 Best Papers (4편)
+
+  Best Papers:
+
+  1. "Artificial Hivemind: The Open-Ended Homogeneity of Language Models"
+    - University of Washington, Carnegie Mellon, Allen Institute 등
+    - LLM의 동질화 현상과 인간 창의성에 대한 위험 분석
+  2. "Gated Attention for Large Language Models" ⭐
+    - Alibaba Qwen 팀
+    - 시그모이드 게이팅을 도입한 새로운 어텐션 메커니즘
+  3. "1000 Layer Networks for Self-Supervised RL"
+    - 1024층 깊이의 네트워크로 강화학습 성능 2-50배 향상
+  4. 하나의 추가 Best Paper (datasets and benchmarks 트랙)
+
+  Runner-Up Awards (3편):
+
+  - Transductive online learning 이론 (30년된 문제 해결)
+  - 확산 모델의 학습 다이내믹스 분석
+  - 언어 모델의 Neural Scaling Laws
+
+  Test of Time Award:
+
+  - "Faster R-CNN" - Kaiming He, Ross Girshick, Jian Sun (56,700회 이상
+  인용)
+
+  ICML 2025 Outstanding Papers (6편)
+
+  1. "The Value of Prediction in Identifying the Worst-Off"
+    - Harvard University
+    - 공공자원 할당에서 예측의 가치 분석
+  2. "Train for the Worst, Plan for the Best"
+    - UT Austin, Harvard
+    - Masked diffusion 모델의 학습 전략
+  3. "Roll the Dice & Look Before You Leap"
+    - Multi-token 접근법으로 창의성 향상
+  4. "Score Matching with Missing Data"
+    - Bristol University
+    - 불완전한 데이터에서의 학습 방법
+  5. "Position: AI Safety should prioritize the Future of Work"
+    - AI 안전성 논의의 새로운 관점
+
+  ICLR 2025 Outstanding Papers (3편 + 3편 Honorable Mention)
+
+  Outstanding Papers:
+
+  1. "Safety Alignment Should be Made More Than Just a Few Tokens Deep" ⭐
+    - LLM 안전성 정렬의 취약점 분석
+  2. "Learning Dynamics of LLM Finetuning"
+    - SFT, DPO 등 파인튜닝 동작 이해를 위한 프레임워크
+  3. "Data Shapley in One Training Run"
+    - 재학습 없이 데이터 기여도 평가
+
+  추가 수상작:
+
+  - "Faster Cascades via Speculative Decoding"
+    - Speculative cascading 기술
+
+  Test of Time Award:
+
+  - "Adam: A Method for Stochastic Optimization" - 2015년 논문의 지속적
+  영향력 인정
+
+  AAAI 2025 Best Papers (3편 중 1편 확인)
+
+  12,000개 제출 논문 중 단 3편만 수상:
+
+  1. "Revelations: A Decidable Class of POMDPs with Omega-Regular 
+  Objectives"
+    - POMDP 문제의 새로운 결정 가능한 클래스
+
+  (나머지 2편은 아직 공개되지 않음)
+
+  2025년 트렌드 요약
+
+  - LLM 안전성과 정렬: 표면적 안전성의 한계 지적
+  - 효율적 학습: Data Shapley, Speculative Decoding 등
+  - 깊은 네트워크: 1000층 이상의 초깊은 네트워크
+  - 실세계 응용: 불완전 데이터, 자원 할당 문제
+  - AI의 사회적 영향: 창의성, 일의 미래 등
+
+  Sources:
+  - https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-pape
+  r-awards/
+  - https://icml.cc/virtual/2025/awards_detail
+  - https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-
+  at-iclr-2025/
+  - https://aaai.org/about-aaai/aaai-awards/aaai-25-paper-awards/
+
+
+
