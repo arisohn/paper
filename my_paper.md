@@ -26,3 +26,25 @@ TreeRL: LLM Reinforcement Learning with On-Policy Tree Search	2025	Reinforcement
 Wider or Deeper? Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search	2025	Inference-Time Compute, Tree Search
 Reflect, Retry, Reward: Self-Improving LLMS via Reinforcement Learning	2025	Reinforcement Learning, Self-Improvement
 L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning	2025	Reinforcement Learning, Reasoning, Length Control
+
+Surprisal-Guided Selection: Compute-Optimal Test-Time Strategies for Execution-Grounded Code Generation
+AlphaEvolve: A coding agent for scientific and algorithmic discovery
+Experiential Reinforcement Learning
+Reinforcement Learning via Self-Distillation
+Learning to Reason in 13 Parameters
+Maximum Likelihood Reinforcement Learning
+Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning
+TokenSkip: Controllable Chain-of-Thought Compression in LLMs
+The Flexibility Trap: Why Arbitrary Order Limits Reasoning Potential in Diffusion Language Models
+From Atomic To Composite: Reinforcement Learning Enables Generalization In Complementary Reasoning
+Nemotron 3 Nano: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning
+Rewarding the Rare: Uniqueness-Aware RL for Creative Problem Solving in LLMs
+Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?
+Learning to Discover at Test Time
+Risk-Sensitive RL for Alleviating Exploration Dilemmas in Large Language Models
+NVIDIA Nemotron 3: Efficient and Open Intelligence
+GDPO: Group reward-Decoupled Normalization Policy Optimization for Multi-reward RL Optimization
+
+ARLArena: A Unified Framework for Stable Agentic Reinforcement Learning
+iGRPO: Self-Feedback-Driven LLM Reasoning
+Entropy-Adaptive Fine-Tuning: Resolving Confident Conflicts to Mitigate Forgetting
